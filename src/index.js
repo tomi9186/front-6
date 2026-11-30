@@ -7,7 +7,7 @@ import App from './App';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <BrowserRouter basename="/tsuk">
+    <BrowserRouter basename="/front-6">
       <App />
     </BrowserRouter>
   </React.StrictMode>
