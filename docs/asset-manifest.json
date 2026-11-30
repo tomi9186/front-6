@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tsuk/static/css/main.13c63f65.css",
+    "main.js": "/tsuk/static/js/main.6301ed48.js",
+    "index.html": "/tsuk/index.html",
+    "main.13c63f65.css.map": "/tsuk/static/css/main.13c63f65.css.map",
+    "main.6301ed48.js.map": "/tsuk/static/js/main.6301ed48.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.13c63f65.css",
+    "static/js/main.6301ed48.js"
+  ]
+}

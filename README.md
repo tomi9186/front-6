@@ -4,7 +4,13 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 ## WordPress API
 
-Set `REACT_APP_WORDPRESS_URL` in the root `.env` file to the WordPress installation base URL (without `/wp-json`). Restart the development server after changing it.
+Copy `.env.example` to `.env` and set `REACT_APP_WORDPRESS_URL` to the WordPress installation base URL (without `/wp-json`).
+
+## Contact form
+
+The contact form sends submissions through the server-side `/api/contact` endpoint. It requires Node.js 18 or newer. Set `RESEND_API_KEY` in the root `.env`; do not prefix it with `REACT_APP_`. Also set `RESEND_FROM_EMAIL` to an address on a domain verified with Resend. `CONTACT_EMAIL` is the inbox that receives messages (defaults to `info@menuto.hr`).
+
+Run `npm start` to start the React app and API together. For production, build the app with `npm run build`, set `NODE_ENV=production`, and run `npm run start:prod` on a Node.js host. The server serves the production build and handles contact submissions.
 
 ## Available Scripts
 

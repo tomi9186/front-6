@@ -2,12 +2,16 @@
   "name": "app",
   "version": "0.1.0",
   "private": true,
+  "homepage": "/tsuk",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^13.5.0",
     "bootstrap": "^5.3.8",
+    "concurrently": "^9.2.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
     "qrcode.react": "^4.2.0",
     "react": "^19.3.0",
     "react-bootstrap-icons": "^1.11.6",
@@ -18,11 +22,15 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "concurrently -k -n api,web \"npm run server\" \"npm run web\"",
+    "server": "node server.js",
+    "web": "react-scripts start",
+    "start:prod": "node server.js",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
+  "proxy": "http://localhost:3001",
   "eslintConfig": {
     "extends": [
       "react-app",
